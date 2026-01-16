@@ -1,0 +1,5 @@
+{
+  "name": "LegalAutoOps - Autonomous Legal Manager",
+  "description": "An autonomous legal operations system leveraging Gemini 2.5/3.0 for zero-touch processing of judicial publications, deadline calculation, and WhatsApp integration.",
+  "requestFramePermissions": []
+}
